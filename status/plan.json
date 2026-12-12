@@ -1,0 +1,20 @@
+{
+ "schema": 1,
+ "generated": "2026-12-12T09:24:54Z",
+ "mode": "full",
+ "products": {
+  "sst-crw": {
+   "tile_key": "v1-sst-crw-20261210T120000Z"
+  },
+  "ssta-crw": {
+   "tile_key": "v1-ssta-crw-20261210T120000Z"
+  },
+  "sst-mur": {
+   "tile_key": "v1-sst-mur-20261211T090000Z",
+   "held_key": "v1-sst-mur-20261210T090000Z"
+  },
+  "ssta-mur": {
+   "tile_key": "v1-ssta-mur-20261209T090000Z"
+  }
+ }
+}

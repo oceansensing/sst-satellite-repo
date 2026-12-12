@@ -1,0 +1,98 @@
+{
+ "schema": 2,
+ "contract": 1,
+ "generated": "2026-12-12T09:28:25Z",
+ "mode": "full",
+ "run": {
+  "id": "48957460790",
+  "url": "https://github.com/oceansensing/sst-satellite-repo/actions/runs/48957460790"
+ },
+ "schedule": {
+  "crons": [
+   "17 3,9,15,21 * * *"
+  ],
+  "longestGapHours": 6.0
+ },
+ "products": {
+  "sst-crw": {
+   "title": "NOAA Coral Reef Watch CoralTemp SST, 5 km",
+   "roots": [
+    "sst-crw.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-12T09:28:25Z",
+   "updated": "2026-12-11T21:24:09Z",
+   "hour": "2026-12-10T12:00:00Z",
+   "modelRun": null,
+   "source": "NOAA Coral Reef Watch, CoralTemp v3.1",
+   "hours": [
+    "2026-12-10T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 45.47,
+   "nearestOffsetHours": 45.47
+  },
+  "ssta-crw": {
+   "title": "NOAA Coral Reef Watch CoralTemp SST anomaly, 5 km",
+   "roots": [
+    "ssta-crw.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-12T09:28:25Z",
+   "updated": "2026-12-11T21:24:09Z",
+   "hour": "2026-12-10T12:00:00Z",
+   "modelRun": null,
+   "source": "NOAA Coral Reef Watch, CoralTemp v3.1",
+   "hours": [
+    "2026-12-10T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 45.47,
+   "nearestOffsetHours": 45.47
+  },
+  "sst-mur": {
+   "title": "JPL MUR SST, 0.01 degree",
+   "roots": [
+    "sst-mur.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-12T09:28:25Z",
+   "updated": "2026-12-12T09:28:25Z",
+   "hour": "2026-12-11T09:00:00Z",
+   "modelRun": null,
+   "source": "NASA JPL, MUR SST v4.1",
+   "hours": [
+    "2026-12-11T09:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 24.47,
+   "nearestOffsetHours": 24.47
+  },
+  "ssta-mur": {
+   "title": "JPL MUR SST anomaly, 0.01 degree",
+   "roots": [
+    "ssta-mur.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-12T09:28:25Z",
+   "updated": "2026-12-11T15:33:33Z",
+   "hour": "2026-12-09T09:00:00Z",
+   "modelRun": null,
+   "source": "NASA JPL MUR SST v4.1 anomaly, NOAA ERD",
+   "hours": [
+    "2026-12-09T09:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 72.47,
+   "nearestOffsetHours": 72.47
+  }
+ }
+}
