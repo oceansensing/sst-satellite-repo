@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": "2026-12-19T09:38:27Z",
+ "mode": "full",
+ "fates": {
+  "sst-crw": "fresh",
+  "ssta-crw": "fresh",
+  "sst-mur": "fresh",
+  "ssta-mur": "held"
+ },
+ "reasons": {
+  "ssta-mur": "step mur-ssta: upstream failed \u2014 ! a server failed after 4 tries: URLError: <urlopen error [Errno 101] Network is unreachable> for https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41anom1day.csv0"
+ },
+ "built": {
+  "ssta-mur-tiles": false,
+  "sst-crw-tiles": true,
+  "ssta-crw-tiles": true,
+  "sst-mur-tiles": true
+ },
+ "withheld": {
+  "sst-crw": {},
+  "ssta-crw": {},
+  "sst-mur": {},
+  "ssta-mur": {}
+ },
+ "deploy": true,
+ "notes": [
+  "ssta-mur: nearest frame is 96.6 h old, past its 96 h budget \u2014 upstream failed to serve newer data (step mur-ssta: upstream failed \u2014 ! a server failed after 4 tries: URLError: <urlopen error [Errno 101] Network is unreachable> for https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41anom1day.csv0)"
+ ],
+ "behind": [],
+ "tile_keys": {
+  "sst-crw": "v1-sst-crw-20261217T120000Z",
+  "ssta-crw": "v1-ssta-crw-20261217T120000Z",
+  "sst-mur": "v1-sst-mur-20261218T090000Z",
+  "ssta-mur": "v1-ssta-mur-20261215T090000Z"
+ }
+}

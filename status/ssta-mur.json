@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "product": "ssta-mur",
+ "title": "JPL MUR SST anomaly, 0.01 degree",
+ "fate": "held",
+ "reason": "step mur-ssta: upstream failed \u2014 ! a server failed after 4 tries: URLError: <urlopen error [Errno 101] Network is unreachable> for https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41anom1day.csv0",
+ "checked": "2026-12-18T21:21:58Z",
+ "updated": "2026-12-17T15:27:39Z",
+ "hour": "2026-12-15T09:00:00Z",
+ "modelRun": null,
+ "source": "NASA JPL MUR SST v4.1 anomaly, NOAA ERD",
+ "hours": [
+  "2026-12-15T09:00:00Z"
+ ],
+ "files": {
+  "ssta-mur.json": {
+   "bytes": 5075749,
+   "sha256": "b00ac38d16d859435389d3cab7ee594df43a69e7dc13a402aa40c4c794d89537"
+  }
+ },
+ "tiles": {
+  "tiles-ssta-mur": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "schema": 1,
+ "generated": "2026-12-19T09:21:20Z",
+ "mode": "full",
+ "products": {
+  "sst-crw": {
+   "tile_key": "v1-sst-crw-20261217T120000Z",
+   "held_key": "v1-sst-crw-20261216T120000Z"
+  },
+  "ssta-crw": {
+   "tile_key": "v1-ssta-crw-20261217T120000Z",
+   "held_key": "v1-ssta-crw-20261216T120000Z"
+  },
+  "sst-mur": {
+   "tile_key": "v1-sst-mur-20261218T090000Z",
+   "held_key": "v1-sst-mur-20261217T090000Z"
+  },
+  "ssta-mur": {
+   "tile_key": "",
+   "held_key": "v1-ssta-mur-20261215T090000Z"
+  }
+ }
+}

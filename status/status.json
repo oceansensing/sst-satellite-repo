@@ -1,0 +1,98 @@
+{
+ "schema": 2,
+ "contract": 1,
+ "generated": "2026-12-19T09:38:27Z",
+ "mode": "full",
+ "run": {
+  "id": "50470125532",
+  "url": "https://github.com/oceansensing/sst-satellite-repo/actions/runs/50470125532"
+ },
+ "schedule": {
+  "crons": [
+   "17 3,9,15,21 * * *"
+  ],
+  "longestGapHours": 6.0
+ },
+ "products": {
+  "sst-crw": {
+   "title": "NOAA Coral Reef Watch CoralTemp SST, 5 km",
+   "roots": [
+    "sst-crw.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-19T09:38:27Z",
+   "updated": "2026-12-19T09:38:27Z",
+   "hour": "2026-12-17T12:00:00Z",
+   "modelRun": null,
+   "source": "NOAA Coral Reef Watch, CoralTemp v3.1",
+   "hours": [
+    "2026-12-17T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 45.64,
+   "nearestOffsetHours": 45.64
+  },
+  "ssta-crw": {
+   "title": "NOAA Coral Reef Watch CoralTemp SST anomaly, 5 km",
+   "roots": [
+    "ssta-crw.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-19T09:38:27Z",
+   "updated": "2026-12-19T09:38:27Z",
+   "hour": "2026-12-17T12:00:00Z",
+   "modelRun": null,
+   "source": "NOAA Coral Reef Watch, CoralTemp v3.1",
+   "hours": [
+    "2026-12-17T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 45.64,
+   "nearestOffsetHours": 45.64
+  },
+  "sst-mur": {
+   "title": "JPL MUR SST, 0.01 degree",
+   "roots": [
+    "sst-mur.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-19T09:38:27Z",
+   "updated": "2026-12-19T09:38:27Z",
+   "hour": "2026-12-18T09:00:00Z",
+   "modelRun": null,
+   "source": "NASA JPL, MUR SST v4.1",
+   "hours": [
+    "2026-12-18T09:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 24.64,
+   "nearestOffsetHours": 24.64
+  },
+  "ssta-mur": {
+   "title": "JPL MUR SST anomaly, 0.01 degree",
+   "roots": [
+    "ssta-mur.json"
+   ],
+   "fate": "held",
+   "reason": "step mur-ssta: upstream failed \u2014 ! a server failed after 4 tries: URLError: <urlopen error [Errno 101] Network is unreachable> for https://coastwatch.pfeg.noaa.gov/erddap/griddap/jplMURSST41anom1day.csv0",
+   "checked": "2026-12-18T21:21:58Z",
+   "updated": "2026-12-17T15:27:39Z",
+   "hour": "2026-12-15T09:00:00Z",
+   "modelRun": null,
+   "source": "NASA JPL MUR SST v4.1 anomaly, NOAA ERD",
+   "hours": [
+    "2026-12-15T09:00:00Z"
+   ],
+   "stale": true,
+   "staleCause": "upstream",
+   "ageHours": 96.64,
+   "nearestOffsetHours": 96.64
+  }
+ }
+}
