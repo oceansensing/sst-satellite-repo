@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "product": "sst-mur",
+ "title": "JPL MUR SST, 0.01 degree",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T15:22:32Z",
+ "began": "2026-12-26T15:22:04Z",
+ "updated": "2026-12-26T13:55:38Z",
+ "hour": "2026-12-25T09:00:00Z",
+ "modelRun": null,
+ "source": "NASA JPL, MUR SST v4.1",
+ "hours": [
+  "2026-12-25T09:00:00Z"
+ ],
+ "files": {
+  "sst-mur.json": {
+   "bytes": 5556110,
+   "sha256": "a3d1aeb8a06508e3774ad2e0d02f8442afae2b52864db3eec451de51726b978a"
+  }
+ },
+ "tiles": {
+  "tiles-sst-mur": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

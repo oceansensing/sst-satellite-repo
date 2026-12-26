@@ -1,0 +1,21 @@
+{
+ "schema": 1,
+ "generated": "2026-12-26T15:21:29Z",
+ "mode": "full",
+ "products": {
+  "sst-crw": {
+   "tile_key": "v1-sst-crw-20261225T120000Z",
+   "held_key": "v1-sst-crw-20261224T120000Z"
+  },
+  "ssta-crw": {
+   "tile_key": "v1-ssta-crw-20261225T120000Z",
+   "held_key": "v1-ssta-crw-20261224T120000Z"
+  },
+  "sst-mur": {
+   "tile_key": "v1-sst-mur-20261225T090000Z"
+  },
+  "ssta-mur": {
+   "tile_key": "v1-ssta-mur-20261225T090000Z-jpl"
+  }
+ }
+}

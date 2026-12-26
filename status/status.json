@@ -1,0 +1,136 @@
+{
+ "schema": 2,
+ "contract": 1,
+ "generated": "2026-12-26T15:22:32Z",
+ "mode": "full",
+ "run": {
+  "id": "51967239299",
+  "url": "https://github.com/oceansensing/sst-satellite-repo/actions/runs/51967239299"
+ },
+ "schedule": {
+  "crons": [
+   "17 3,9,15,21 * * *"
+  ],
+  "longestGapHours": 6.0
+ },
+ "products": {
+  "sst-crw": {
+   "title": "NOAA Coral Reef Watch CoralTemp SST, 5 km",
+   "roots": [
+    "sst-crw.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T15:22:32Z",
+   "updated": "2026-12-26T15:22:32Z",
+   "hour": "2026-12-25T12:00:00Z",
+   "modelRun": null,
+   "source": "NOAA Coral Reef Watch, CoralTemp v3.1",
+   "hours": [
+    "2026-12-25T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 27.38,
+   "nearestOffsetHours": 27.38,
+   "health": {
+    "sst-crw": {
+     "root": "sst-crw.json",
+     "servers": [
+      {
+       "name": "NOAA Coral Reef Watch",
+       "state": "ok",
+       "asked": 1,
+       "unanswered": 0,
+       "kept": 0,
+       "failedRuns": 0
+      }
+     ],
+     "gave": {
+      "server": "NOAA Coral Reef Watch",
+      "day": "2026-12-25"
+     }
+    }
+   }
+  },
+  "ssta-crw": {
+   "title": "NOAA Coral Reef Watch CoralTemp SST anomaly, 5 km",
+   "roots": [
+    "ssta-crw.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T15:22:32Z",
+   "updated": "2026-12-26T15:22:32Z",
+   "hour": "2026-12-25T12:00:00Z",
+   "modelRun": null,
+   "source": "NOAA Coral Reef Watch, CoralTemp v3.1",
+   "hours": [
+    "2026-12-25T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 27.38,
+   "nearestOffsetHours": 27.38,
+   "health": {
+    "ssta-crw": {
+     "root": "ssta-crw.json",
+     "servers": [
+      {
+       "name": "NOAA Coral Reef Watch",
+       "state": "ok",
+       "asked": 1,
+       "unanswered": 0,
+       "kept": 0,
+       "failedRuns": 0
+      }
+     ],
+     "gave": {
+      "server": "NOAA Coral Reef Watch",
+      "day": "2026-12-25"
+     }
+    }
+   }
+  },
+  "sst-mur": {
+   "title": "JPL MUR SST, 0.01 degree",
+   "roots": [
+    "sst-mur.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T15:22:32Z",
+   "updated": "2026-12-26T13:55:38Z",
+   "hour": "2026-12-25T09:00:00Z",
+   "modelRun": null,
+   "source": "NASA JPL, MUR SST v4.1",
+   "hours": [
+    "2026-12-25T09:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 30.38,
+   "nearestOffsetHours": 30.38
+  },
+  "ssta-mur": {
+   "title": "JPL MUR SST anomaly, 0.01 degree",
+   "roots": [
+    "ssta-mur.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T15:22:32Z",
+   "updated": "2026-12-26T13:55:38Z",
+   "hour": "2026-12-25T09:00:00Z",
+   "modelRun": null,
+   "source": "NASA JPL, MUR SST v4.1",
+   "hours": [
+    "2026-12-25T09:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 30.38,
+   "nearestOffsetHours": 30.38
+  }
+ }
+}
