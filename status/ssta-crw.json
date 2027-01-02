@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "product": "ssta-crw",
+ "title": "NOAA Coral Reef Watch CoralTemp SST anomaly, 5 km",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T21:22:46Z",
+ "began": "2027-01-02T21:22:15Z",
+ "updated": "2027-01-02T15:22:10Z",
+ "hour": "2027-01-01T12:00:00Z",
+ "modelRun": null,
+ "source": "NOAA Coral Reef Watch, CoralTemp v3.1",
+ "hours": [
+  "2027-01-01T12:00:00Z"
+ ],
+ "files": {
+  "ssta-crw.json": {
+   "bytes": 5236943,
+   "sha256": "6116d376d2782058554b3c04f2ef001d5d0097673c9ea48e2e8ef1c4319ed11b"
+  }
+ },
+ "health": {
+  "ssta-crw": {
+   "root": "ssta-crw.json",
+   "servers": [
+    {
+     "name": "NOAA Coral Reef Watch",
+     "state": "ok",
+     "asked": 1,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    }
+   ],
+   "gave": {
+    "server": "NOAA Coral Reef Watch",
+    "day": "2027-01-01"
+   }
+  }
+ },
+ "tiles": {
+  "tiles-ssta-crw": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

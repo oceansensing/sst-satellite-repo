@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "generated": "2027-01-02T21:22:46Z",
+ "mode": "full",
+ "fates": {
+  "sst-crw": "fresh",
+  "ssta-crw": "fresh",
+  "sst-mur": "fresh",
+  "ssta-mur": "fresh"
+ },
+ "reasons": {},
+ "built": {},
+ "withheld": {
+  "sst-crw": {},
+  "ssta-crw": {},
+  "sst-mur": {},
+  "ssta-mur": {}
+ },
+ "deploy": true,
+ "notes": [],
+ "behind": [],
+ "tile_keys": {
+  "sst-crw": "v1-sst-crw-20270101T120000Z",
+  "ssta-crw": "v1-ssta-crw-20270101T120000Z",
+  "sst-mur": "v1-sst-mur-20270101T090000Z",
+  "ssta-mur": "v1-ssta-mur-20270101T090000Z-jpl"
+ }
+}

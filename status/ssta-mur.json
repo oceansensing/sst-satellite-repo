@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "product": "ssta-mur",
+ "title": "JPL MUR SST anomaly, 0.01 degree",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T21:22:46Z",
+ "began": "2027-01-02T21:22:16Z",
+ "updated": "2027-01-02T09:25:54Z",
+ "hour": "2027-01-01T09:00:00Z",
+ "modelRun": null,
+ "source": "NASA JPL, MUR SST v4.1",
+ "hours": [
+  "2027-01-01T09:00:00Z"
+ ],
+ "files": {
+  "ssta-mur.json": {
+   "bytes": 5062317,
+   "sha256": "0b421dff420752a59420e9ea12c772177c069f4bbf67c9889d7ecea778626725"
+  }
+ },
+ "tiles": {
+  "tiles-ssta-mur": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}
